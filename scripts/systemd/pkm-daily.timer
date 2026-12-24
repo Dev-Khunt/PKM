@@ -1,0 +1,14 @@
+[Unit]
+Description=Run PKM Daily Knowledge Pipeline every day at 11:00 AM
+
+[Timer]
+# Daily schedule in local machine time (change HH:MM:SS here to reschedule).
+OnCalendar=*-*-* 11:00:00
+# Catch up missed runs automatically on next boot/wake if the machine was off.
+Persistent=true
+# Small random delay (0-2 min) to avoid hitting exact top-of-the-hour spikes.
+RandomizedDelaySec=120
+Unit=pkm-daily.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Browser Profiles (sensitive authenticated sessions)
+browser_profiles/
+
+# Local Database, Backups, Locks & Logs
+data/database/
+data/backups/
+data/exports/
+data/*.lock
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+

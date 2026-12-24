@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><title>SQLite WAL Mode Deep Dive | ChatGPT</title></head>
+<body>
+  <main>
+    <div data-message-author-role="user" data-message-id="msg-u1">
+      <p>How do I enable WAL mode in SQLite using Python?</p>
+    </div>
+    <div data-message-author-role="assistant" data-message-id="msg-a1">
+      <p>Enable Write-Ahead Logging when opening a connection:</p>
+      <pre><code class="language-python">conn.execute("PRAGMA journal_mode=WAL;")
+conn.execute("PRAGMA busy_timeout=5000;")</code></pre>
+      <p>This allows concurrent readers during writes.</p>
+    </div>
+  </main>
+</body>
+</html>
+
